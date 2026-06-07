@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import cvPt from '../assets/files/curriculo-lucas-anselmo-moraes-da-silva.pdf';
 import cvEn from '../assets/files/lucas-anselmo-curriculum.pdf';
 import { Download } from '../assets/svg/download';
