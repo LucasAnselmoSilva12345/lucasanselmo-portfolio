@@ -22,6 +22,10 @@ const footerLink: FooterLink[] = [
     to: "/social-networks",
     label: "footer.social_network",
   },
+  {
+    to: "/contact",
+    label: "header.contact",
+  },
 ];
 
 export function Footer() {

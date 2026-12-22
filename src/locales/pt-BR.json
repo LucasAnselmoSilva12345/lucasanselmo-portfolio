@@ -2,7 +2,8 @@
   "header": {
     "position": "Desenvolvedor Front-end",
     "projects": "Projetos",
-    "carrer": "Carreira"
+    "carrer": "Carreira",
+    "contact": "Contato"
   },
   "hero": {
     "available": "Disponível para novas oportunidades",
@@ -91,5 +92,21 @@
     "projects": "Projetos",
     "articles": "Artigos",
     "social_network": "Redes Sociais"
+  },
+  "contact": {
+    "title": "Contato",
+    "description": "Vamos conversar sobre oportunidades, projetos ou parcerias.",
+    "cta_title": "Vamos construir algo juntos?",
+    "cta_text": "O caminho mais rápido para falar comigo é pelo LinkedIn. Respondo mensagens sobre vagas, projetos e colaborações.",
+    "linkedin_cta": "Chamar no LinkedIn"
+  },
+  "not_found": {
+    "title": "Página não encontrada",
+    "description": "O endereço que você tentou acessar não existe ou foi movido.",
+    "back": "Voltar para o início"
+  },
+  "seo": {
+    "default_title": "Lucas Anselmo | Desenvolvedor Front-end React e Next.js",
+    "default_description": "Desenvolvedor front-end com 4+ anos de experiência em React, TypeScript e Next.js. Veja meus projetos, carreira no CPQD e e-commerce, e entre em contato."
   }
 }

@@ -19,6 +19,11 @@ const navLinks: NavLink[] = [
     to: "/projects",
     label: "header.projects",
   },
+  {
+    id: uuidv4(),
+    to: "/contact",
+    label: "header.contact",
+  },
 ];
 
 export function MainNav() {

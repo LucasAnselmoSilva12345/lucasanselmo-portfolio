@@ -1,14 +1,14 @@
-import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router';
-import { ArrowRightIcon } from '@radix-ui/react-icons';
+import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
+import { ArrowRightIcon } from "@radix-ui/react-icons";
 
 export function Hero() {
   const { t } = useTranslation();
 
   const stats = [
-    { value: '4+', label: t('hero.stats.years') },
-    { value: '10+', label: t('hero.stats.projects') },
-    { value: 'B2B', label: t('hero.stats.focus') },
+    { value: "4+", label: t("hero.stats.years") },
+    { value: "10+", label: t("hero.stats.projects") },
+    { value: "B2B", label: t("hero.stats.focus") },
   ];
 
   return (
@@ -25,35 +25,33 @@ export function Hero() {
       <div className="relative">
         <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-emerald-300 animate-fade-up">
           <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-dot" />
-          {t('hero.available')}
+          {t("hero.available")}
         </span>
 
-        <h2 className="mt-4 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight animate-fade-up delay-100">
-          {t('hero.headline_start')}{' '}
+        <h1 className="mt-4 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight animate-fade-up delay-100">
+          {t("hero.headline_start")}{" "}
           <span className="bg-gradient-to-r from-brand-400 to-indigo-400 bg-clip-text text-transparent">
-            {t('hero.headline_highlight')}
+            {t("hero.headline_highlight")}
           </span>
-        </h2>
+        </h1>
 
         <p className="mt-4 max-w-xl text-base md:text-lg text-neutral-300 animate-fade-up delay-200">
-          {t('hero.subtitle')}
+          {t("hero.subtitle")}
         </p>
 
         <div className="mt-6 flex flex-wrap gap-3 animate-fade-up delay-300">
-          <a
-            href="https://www.linkedin.com/in/lucas-anselmo-desenvolvedor/"
-            target="_blank"
-            rel="noreferrer"
+          <Link
+            to="/contact"
             className="group inline-flex items-center gap-2 rounded-lg bg-brand-500 px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-400 hover:-translate-y-0.5"
           >
-            {t('hero.cta_primary')}
+            {t("hero.cta_primary")}
             <ArrowRightIcon className="transition group-hover:translate-x-1" />
-          </a>
+          </Link>
           <Link
             to="/projects"
             className="inline-flex items-center gap-2 rounded-lg border border-white/20 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/10 hover:-translate-y-0.5"
           >
-            {t('hero.cta_secondary')}
+            {t("hero.cta_secondary")}
           </Link>
         </div>
 

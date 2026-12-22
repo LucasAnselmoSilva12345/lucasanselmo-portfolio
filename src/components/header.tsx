@@ -20,12 +20,15 @@ export function Header() {
           <img
             className="object-cover w-12 h-12 rounded-lg ring-2 ring-brand-500/40"
             src="https://github.com/LucasAnselmoSilva12345.png"
-            alt=""
+            alt="Lucas Anselmo"
+            width={48}
+            height={48}
+            fetchPriority="high"
           />
           <div>
-            <h1 className="text-base font-nunito font-bold">
+            <p className="text-base font-nunito font-bold">
               <Link to="/">Lucas Anselmo</Link>
-            </h1>
+            </p>
 
             <p className="text-sm text-neutral-700 font-nunito font-medium">
               {t("header.position")}
@@ -55,6 +58,8 @@ export function Header() {
       />
 
       <aside
+        inert={!isOpen}
+        aria-hidden={!isOpen}
         className={`fixed top-0 right-0 h-full w-full bg-white z-50 transform transition-transform duration-300 ease-in-out md:hidden flex flex-col ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
@@ -65,11 +70,14 @@ export function Header() {
               className="object-cover w-12 h-12 rounded-lg"
               src="https://github.com/LucasAnselmoSilva12345.png"
               alt=""
+              width={48}
+              height={48}
+              loading="lazy"
             />
             <div>
-              <h1 className="text-base font-nunito font-bold">
+              <p className="text-base font-nunito font-bold">
                 <Link to="/">Lucas Anselmo</Link>
-              </h1>
+              </p>
 
               <p className="text-sm text-neutral-700 font-nunito font-medium">
                 {t("header.position")}
