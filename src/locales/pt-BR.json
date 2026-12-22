@@ -108,5 +108,17 @@
   "seo": {
     "default_title": "Lucas Anselmo | Desenvolvedor Front-end React e Next.js",
     "default_description": "Desenvolvedor front-end com 4+ anos de experiência em React, TypeScript e Next.js. Veja meus projetos, carreira no CPQD e e-commerce, e entre em contato."
+  },
+  "a11y": {
+    "skip": "Pular para o conteúdo principal",
+    "open_menu": "Abrir menu",
+    "close_menu": "Fechar menu",
+    "menu": "Menu de navegação",
+    "main_nav": "Navegação principal",
+    "footer_nav": "Links do rodapé",
+    "new_tab": "(abre em nova aba)",
+    "download_hint": "(download do arquivo PDF)",
+    "tech_list": "Tecnologias utilizadas",
+    "page_loaded": "Página carregada"
   }
 }

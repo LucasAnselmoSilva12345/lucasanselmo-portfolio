@@ -1,6 +1,8 @@
 export function NextJs() {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width="24px"
       height="24px"
       viewBox="0 0 24 24"

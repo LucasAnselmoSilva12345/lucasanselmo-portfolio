@@ -48,10 +48,11 @@ export function Contact() {
             href="https://www.linkedin.com/in/lucas-anselmo-desenvolvedor/"
             target="_blank"
             rel="noreferrer"
-            className="mt-6 inline-flex items-center gap-2 rounded-lg bg-brand-500 px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-400 hover:-translate-y-0.5"
+            className="mt-6 inline-flex items-center gap-2 rounded-lg bg-brand-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-sky-800 hover:-translate-y-0.5"
           >
             <LinkedInIcon />
             {t("contact.linkedin_cta")}
+            <span className="sr-only">{t("a11y.new_tab")}</span>
           </a>
         </div>
       </div>
@@ -68,7 +69,8 @@ export function Contact() {
               <GithubIcon />
               GitHub
             </span>
-            <ExternalLinkIcon />
+            <ExternalLinkIcon aria-hidden="true" />
+            <span className="sr-only">{t("a11y.new_tab")}</span>
           </a>
         </li>
         <li>
@@ -78,8 +80,9 @@ export function Contact() {
             className="flex h-full items-center justify-between gap-3 rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:border-brand-500 hover:shadow-md"
           >
             <span className="flex items-center gap-3 font-nunito font-bold">
-              <DownloadIcon />
+              <DownloadIcon aria-hidden="true" />
               {t("curriculum.title")}
+              <span className="sr-only"> {t("a11y.download_hint")}</span>
             </span>
           </a>
         </li>

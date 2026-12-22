@@ -1,6 +1,7 @@
-import { ComponentProps } from 'react';
+import { ComponentProps } from "react";
+import { useTranslation } from "react-i18next";
 
-type SpanControlType = ComponentProps<'span'>;
+type SpanControlType = ComponentProps<"span">;
 export function Control(props: SpanControlType) {
   return (
     <span
@@ -10,15 +11,19 @@ export function Control(props: SpanControlType) {
   );
 }
 
-type ExternalLinkButtonType = ComponentProps<'a'>;
-export function Root(props: ExternalLinkButtonType) {
+type ExternalLinkButtonType = ComponentProps<"a">;
+export function Root({ children, ...props }: ExternalLinkButtonType) {
+  const { t } = useTranslation();
+
   return (
-    <h3>
-      <a
-        className="w-full p-3 flex items-center justify-between text-neutral-800 border rounded-sm border-neutral-400 transition-all duration-200 ease-in-out hover:bg-slate-100"
-        target="_blank"
-        {...props}
-      />
-    </h3>
+    <a
+      className="w-full p-3 flex items-center justify-between text-neutral-800 border rounded-sm border-neutral-500 bg-white transition-all duration-200 ease-in-out hover:bg-slate-100"
+      target="_blank"
+      rel="noreferrer"
+      {...props}
+    >
+      {children}
+      <span className="sr-only">{t("a11y.new_tab")}</span>
+    </a>
   );
 }

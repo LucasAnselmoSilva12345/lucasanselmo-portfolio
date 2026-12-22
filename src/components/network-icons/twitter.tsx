@@ -1,6 +1,8 @@
 export function TwitterIcon() {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={15}
       height={15}
       viewBox="0 0 15 15"

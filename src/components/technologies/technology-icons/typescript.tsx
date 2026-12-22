@@ -1,6 +1,8 @@
 export function TypeScript() {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width="24px"
       height="24px"
       viewBox="0 0 256 256"

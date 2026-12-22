@@ -42,10 +42,10 @@ export function Hero() {
         <div className="mt-6 flex flex-wrap gap-3 animate-fade-up delay-300">
           <Link
             to="/contact"
-            className="group inline-flex items-center gap-2 rounded-lg bg-brand-500 px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-400 hover:-translate-y-0.5"
+            className="group inline-flex items-center gap-2 rounded-lg bg-brand-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-sky-800 hover:-translate-y-0.5"
           >
             {t("hero.cta_primary")}
-            <ArrowRightIcon className="transition group-hover:translate-x-1" />
+            <ArrowRightIcon aria-hidden="true" className="transition group-hover:translate-x-1" />
           </Link>
           <Link
             to="/projects"

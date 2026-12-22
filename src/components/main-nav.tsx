@@ -26,12 +26,20 @@ const navLinks: NavLink[] = [
   },
 ];
 
-export function MainNav() {
+interface MainNavProps {
+  ariaLabel: string;
+  className?: string;
+}
+
+export function MainNav({
+  ariaLabel,
+  className = "flex items-center gap-2",
+}: MainNavProps) {
   const { t } = useTranslation();
 
   return (
-    <nav>
-      <ul className="flex items-center gap-2">
+    <nav aria-label={ariaLabel}>
+      <ul className={className}>
         {navLinks.map((params) => (
           <li key={params.id}>
             <NavLink

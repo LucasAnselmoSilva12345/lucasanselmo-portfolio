@@ -28,7 +28,7 @@ export function Articles() {
             <ReaderIcon />
             XVI CONICT Scientific Congress 2023
           </ExternalLinkButton.Control>
-          <ExternalLinkIcon />
+          <ExternalLinkIcon aria-hidden="true" />
         </ExternalLinkButton.Root>
 
         <ExternalLinkButton.Root href="https://www.youtube.com/live/Hu8ViS9q8QU?si=-8jIAO1mSXR5Aiy5&t=5375">
@@ -36,7 +36,7 @@ export function Articles() {
             <ReaderIcon />
             FliSOL 2022
           </ExternalLinkButton.Control>
-          <ExternalLinkIcon />
+          <ExternalLinkIcon aria-hidden="true" />
         </ExternalLinkButton.Root>
       </div>
     </section>

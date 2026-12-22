@@ -1,6 +1,8 @@
 export function LinkedInIcon() {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={18}
       height={18}
       viewBox="0 0 15 15"

@@ -19,7 +19,7 @@ export function NotFound() {
       </p>
       <Link
         to="/"
-        className="mt-6 inline-flex rounded-lg bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-600 hover:-translate-y-0.5"
+        className="mt-6 inline-flex rounded-lg bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-brand-700 hover:-translate-y-0.5"
       >
         {t("not_found.back")}
       </Link>

@@ -38,9 +38,9 @@ export function Card({
         <div className="flex flex-col gap-2">
           {(code || period || status) && (
             <div className="flex flex-wrap items-center gap-2 text-xs font-nunito font-semibold">
-              {period && <span className="text-neutral-500">{period}</span>}
+              {period && <span className="text-neutral-600">{period}</span>}
               {status && (
-                <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-emerald-700">
+                <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-emerald-800">
                   {t(status)}
                 </span>
               )}
@@ -52,11 +52,14 @@ export function Card({
             </div>
           )}
 
-          <h4 className="text-base font-nunito font-bold lg:text-lg">
+          <h3 className="text-base font-nunito font-bold lg:text-lg">
             {displayTitle}
-          </h4>
+          </h3>
 
-          <ul className="flex flex-wrap items-center gap-2">
+          <ul
+            className="flex flex-wrap items-center gap-2"
+            aria-label={t("a11y.tech_list")}
+          >
             {technologies.map((tech) => (
               <li
                 key={tech}
@@ -101,9 +104,10 @@ export function Card({
                 rel="noreferrer"
                 key={link.url}
                 href={link.url}
-                className="flex items-center gap-1 text-sm font-nunito font-bold text-brand-700 transition hover:text-brand-500"
+                className="flex items-center gap-1 text-sm font-nunito font-bold text-brand-700 transition hover:text-brand-600 hover:underline underline-offset-4"
               >
-                {t(link.label)} <ExternalLinkIcon />
+                {t(link.label)} <ExternalLinkIcon aria-hidden="true" />
+                <span className="sr-only">{t("a11y.new_tab")}</span>
               </a>
             ))}
           </div>

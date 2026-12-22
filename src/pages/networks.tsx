@@ -31,7 +31,7 @@ export function Networks() {
           <LinkedInIcon />
           <span className="font-nunito font-semibold">Linkedin</span>
         </ExternalLinkButton.Control>
-        <ExternalLinkIcon />
+        <ExternalLinkIcon aria-hidden="true" />
       </ExternalLinkButton.Root>
 
       <ExternalLinkButton.Root href="https://github.com/LucasAnselmoSilva12345">
@@ -39,7 +39,7 @@ export function Networks() {
           <GithubIcon />
           <span className="font-nunito font-semibold">GitHub</span>
         </ExternalLinkButton.Control>
-        <ExternalLinkIcon />
+        <ExternalLinkIcon aria-hidden="true" />
       </ExternalLinkButton.Root>
 
       <ExternalLinkButton.Root href="https://x.com/LucasAnselmo202">
@@ -47,7 +47,7 @@ export function Networks() {
           <TwitterIcon />
           <span className="font-nunito font-semibold">X / Twitter</span>
         </ExternalLinkButton.Control>
-        <ExternalLinkIcon />
+        <ExternalLinkIcon aria-hidden="true" />
       </ExternalLinkButton.Root>
 
       <ExternalLinkButton.Root href="https://www.instagram.com/lucas_anselmo2025/">
@@ -55,7 +55,7 @@ export function Networks() {
           <InstagramIcon />
           <span className="font-nunito font-semibold">Instagram</span>
         </ExternalLinkButton.Control>
-        <ExternalLinkIcon />
+        <ExternalLinkIcon aria-hidden="true" />
       </ExternalLinkButton.Root>
     </section>
   );

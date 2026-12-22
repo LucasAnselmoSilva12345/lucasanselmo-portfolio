@@ -10,10 +10,13 @@ export function List() {
       {companyProjects.map((group) => (
         <section key={group.company} aria-label={group.company}>
           <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 border-b border-neutral-200 pb-2">
-            <h3 className="flex items-center gap-2 text-xl font-nunito font-extrabold">
-              <span className="h-5 w-1 rounded-full bg-brand-500" />
+            <h2 className="flex items-center gap-2 text-xl font-nunito font-extrabold">
+              <span
+                aria-hidden="true"
+                className="h-5 w-1 rounded-full bg-brand-500"
+              />
               {group.company}
-            </h3>
+            </h2>
             <p className="text-sm font-nunito text-neutral-600">
               {t(group.role)} · {group.period}
             </p>
