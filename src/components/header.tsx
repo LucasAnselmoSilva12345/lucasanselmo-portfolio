@@ -1,9 +1,9 @@
-import { useState } from 'react';
-import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router';
-import { MainNav } from './main-nav';
-import { LanguageSwitcher } from './language-switcher';
-import { HamburgerMenuIcon, Cross1Icon } from '@radix-ui/react-icons';
+import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
+import { MainNav } from "./main-nav";
+import { LanguageSwitcher } from "./language-switcher";
+import { HamburgerMenuIcon, Cross1Icon } from "@radix-ui/react-icons";
 
 export function Header() {
   const { t } = useTranslation();
@@ -15,10 +15,10 @@ export function Header() {
 
   return (
     <>
-      <header className="relative w-full md:max-w-3xl md:my-0 md:mx-auto flex items-center justify-between">
+      <header className="sticky top-2 z-30 w-full md:max-w-3xl md:mx-auto flex items-center justify-between rounded-2xl border border-neutral-200 bg-white/80 px-3 py-2 shadow-sm backdrop-blur-md">
         <div className="flex items-start gap-x-2">
           <img
-            className="object-cover w-12 h-12 rounded-lg"
+            className="object-cover w-12 h-12 rounded-lg ring-2 ring-brand-500/40"
             src="https://github.com/LucasAnselmoSilva12345.png"
             alt=""
           />
@@ -28,7 +28,7 @@ export function Header() {
             </h1>
 
             <p className="text-sm text-neutral-700 font-nunito font-medium">
-              {t('header.position')}
+              {t("header.position")}
             </p>
           </div>
         </div>
@@ -50,13 +50,13 @@ export function Header() {
       <div
         onClick={closeMenu}
         className={`fixed inset-0 bg-black/40 backdrop-blur-sm transition-opacity duration-300 z-40 md:hidden ${
-          isOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+          isOpen ? "opacity-100 visible" : "opacity-0 invisible"
         }`}
       />
 
       <aside
         className={`fixed top-0 right-0 h-full w-full bg-white z-50 transform transition-transform duration-300 ease-in-out md:hidden flex flex-col ${
-          isOpen ? 'translate-x-0' : 'translate-x-full'
+          isOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
         <div className="flex items-center justify-between p-6 border-b">
@@ -72,7 +72,7 @@ export function Header() {
               </h1>
 
               <p className="text-sm text-neutral-700 font-nunito font-medium">
-                {t('header.position')}
+                {t("header.position")}
               </p>
             </div>
           </div>

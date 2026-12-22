@@ -1,23 +1,35 @@
-import { useState } from 'react';
-import { projectProduction, projectPersonal } from '../../data/projectsData';
-import { Card } from './card';
-import { Tabs } from './tabs';
+import { useTranslation } from "react-i18next";
+import { companyProjects } from "../../data/projectsData";
+import { Card } from "./card";
 
 export function List() {
-  const [selectedTab, setSelectedTab] = useState<'production' | 'personal'>(
-    'production'
-  );
+  const { t } = useTranslation();
 
-  const projects =
-    selectedTab === 'production' ? projectProduction : projectPersonal;
   return (
-    <div>
-      <Tabs selected={selectedTab} onChange={setSelectedTab} />
-      <div className="grid lg:grid-cols-2 gap-2 lg:gap-3">
-        {projects.map((project, index) => (
-          <Card key={index} {...project} />
-        ))}
-      </div>
+    <div className="space-y-10">
+      {companyProjects.map((group) => (
+        <section key={group.company} aria-label={group.company}>
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 border-b border-neutral-200 pb-2">
+            <h3 className="flex items-center gap-2 text-xl font-nunito font-extrabold">
+              <span className="h-5 w-1 rounded-full bg-brand-500" />
+              {group.company}
+            </h3>
+            <p className="text-sm font-nunito text-neutral-600">
+              {t(group.role)} · {group.period}
+            </p>
+          </div>
+
+          <div className="grid gap-3 lg:grid-cols-2">
+            {group.projects.map((project) => (
+              <Card
+                key={project.title}
+                {...project}
+                className={project.image ? "" : "lg:col-span-2"}
+              />
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   );
 }

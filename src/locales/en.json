@@ -4,6 +4,19 @@
     "projects": "Projects",
     "carrer": "Career"
   },
+  "hero": {
+    "available": "Available for new opportunities",
+    "headline_start": "Interfaces that combine performance and",
+    "headline_highlight": "user experience.",
+    "subtitle": "Front-end developer working with React, TypeScript and Next.js. I build scalable, accessible web products ready for the business.",
+    "cta_primary": "Let's talk",
+    "cta_secondary": "View projects",
+    "stats": {
+      "years": "years of experience",
+      "projects": "projects delivered",
+      "focus": "telecom & e-commerce"
+    }
+  },
   "profile": {
     "title": "Professional Profile",
     "paragraphs": [
@@ -15,9 +28,7 @@
   },
   "projects": {
     "title": "Projects",
-    "description": "In this section, I present both professional and personal projects developed as a Front-end Developer and Tech Lead in real production environments. All projects were built with a strong focus on performance, SEO, accessibility, and user experience.",
-    "professional": "Professional",
-    "personal": "Personal",
+    "description": "Projects built in real production environments, grouped by the company where I worked.",
     "code": "View Code",
     "preview": "Live Preview",
     "project_professional": {
@@ -26,11 +37,16 @@
       "ld_description": "Online store designed for the children's market, focused on delivering a welcoming, intuitive, and safe shopping experience.",
       "be_description": "Minimalist sofas and armchairs e-commerce platform, centered on clean design and a premium user experience."
     },
-    "project_personal": {
-      "fit_description": "Fit Feed is an application that allows users to share workout routines, diets, and health-related content in an interactive way.",
-      "food_description": "Food Recipe is an application designed to explore a wide collection of recipes, providing a practical and inspiring cooking experience.",
-      "social_description": "Social Pets is a platform where pet owners can share photos and interact with other pet lovers.",
-      "john_description": "A web-based task management application designed to help users organize their routines and efficiently manage daily activities."
+    "role_label": "Role",
+    "team_label": "Team",
+    "cpqd": {
+      "digital_twin": {
+        "title": "Digital twin to simulate the relocation of Telefônica VIVO sites",
+        "status": "Completed",
+        "role": "Front-end Developer",
+        "team": "Lucas Anselmo Moraes Da Silva (Front-end Developer) and Anderson Delcio Parreira (Manager)",
+        "description": "Development of a digital twin to simulate relocating existing Telefônica VIVO sites to other pre-existing towers (sharings), considering costs and technical and business factors. The key challenge is simulating outcomes from geospatial and tabular data on access network coverage and load, customer connectivity and transport network assessment, plus cost and traffic load tables for every network technology, split by frequency, at national scale, with spatial joins anchored on very small grids projected over Brazilian census tracts."
+      }
     }
   },
   "career": {
