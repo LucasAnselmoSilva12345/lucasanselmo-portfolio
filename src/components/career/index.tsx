@@ -3,10 +3,12 @@ import { Card } from "./card";
 
 export function List() {
   return (
-    <div className="space-y-2">
-      {experiences.map((experience, index) => (
-        <Card key={index} {...experience} />
+    <ul className="space-y-2">
+      {experiences.map((experience) => (
+        <li key={`${experience.company}-${experience.period}`}>
+          <Card {...experience} />
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }

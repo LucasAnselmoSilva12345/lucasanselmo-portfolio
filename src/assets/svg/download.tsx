@@ -1,6 +1,8 @@
 export function Download() {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={20}
       height={20}
       viewBox="0 0 15 15"

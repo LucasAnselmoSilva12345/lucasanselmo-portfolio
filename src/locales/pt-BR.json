@@ -2,7 +2,21 @@
   "header": {
     "position": "Desenvolvedor Front-end",
     "projects": "Projetos",
-    "carrer": "Carreira"
+    "carrer": "Carreira",
+    "contact": "Contato"
+  },
+  "hero": {
+    "available": "Disponível para novas oportunidades",
+    "headline_start": "Interfaces que unem performance e",
+    "headline_highlight": "experiência do usuário.",
+    "subtitle": "Desenvolvedor front-end com React, TypeScript e Next.js. Construo produtos web escaláveis, acessíveis e prontos para o negócio.",
+    "cta_primary": "Vamos conversar",
+    "cta_secondary": "Ver projetos",
+    "stats": {
+      "years": "anos de experiência",
+      "projects": "projetos entregues",
+      "focus": "telecom e e-commerce"
+    }
   },
   "profile": {
     "title": "Perfil Profissional",
@@ -15,9 +29,7 @@
   },
   "projects": {
     "title": "Projetos",
-    "description": "Nesta seção, apresento projetos profissionais e pessoais desenvolvidos como Desenvolvedor Front-end e Tech Lead em ambientes reais de produção. Todos foram construídos com foco em performance, SEO, acessibilidade e experiência do usuário.",
-    "professional": "Profissionais",
-    "personal": "Pessoais",
+    "description": "Projetos desenvolvidos em ambientes reais de produção, organizados por empresa onde atuei.",
     "code": "Ver código",
     "preview": "Visualizar",
     "project_professional": {
@@ -26,11 +38,16 @@
       "ld_description": "Loja virtual voltada ao público infantil, com foco em uma experiência acolhedora, intuitiva e segura.",
       "be_description": "E-commerce de sofás e poltronas minimalistas, com foco em design limpo e experiência premium."
     },
-    "project_personal": {
-      "fit_description": "Fit Feed é uma aplicação que permite aos usuários compartilhar rotinas de treino, dietas e conteúdos relacionados à saúde e bem-estar.",
-      "food_description": "Food Recipe é uma aplicação para explorar uma extensa coleção de receitas, proporcionando uma experiência prática e inspiradora na cozinha.",
-      "social_description": "Social Pets é uma plataforma onde donos de animais de estimação podem compartilhar fotos e interagir com outros apaixonados por pets.",
-      "john_description": "Aplicativo web de lista de tarefas desenvolvido para ajudar na organização da rotina e no gerenciamento eficiente de atividades diárias."
+    "role_label": "Papel",
+    "team_label": "Equipe",
+    "cpqd": {
+      "digital_twin": {
+        "title": "Gêmeo digital para simular o remanejamento de sites da Telefônica VIVO",
+        "status": "Concluído",
+        "role": "Desenvolvedor Front-end",
+        "team": "Lucas Anselmo Moraes Da Silva (Desenvolvedor) e Anderson Delcio Parreira (Coordenador)",
+        "description": "Desenvolvimento de um gêmeo digital para simular o remanejamento de sites existentes da Telefônica VIVO para outras torres pré-existentes (sharings), considerando custos e fatores técnicos e de negócio. O desafio central é simular resultados com dados geoespaciais e tabulares de cobertura e carga da rede de acesso, conectividade de clientes e avaliação da rede de transporte, além de custos e carga de tráfego para todas as tecnologias de rede, separados por frequência, em escala nacional, com cruzamentos espaciais ancorados em grids de dimensão super reduzida projetados sobre os setores censitários brasileiros."
+      }
     }
   },
   "career": {
@@ -75,5 +92,33 @@
     "projects": "Projetos",
     "articles": "Artigos",
     "social_network": "Redes Sociais"
+  },
+  "contact": {
+    "title": "Contato",
+    "description": "Vamos conversar sobre oportunidades, projetos ou parcerias.",
+    "cta_title": "Vamos construir algo juntos?",
+    "cta_text": "O caminho mais rápido para falar comigo é pelo LinkedIn. Respondo mensagens sobre vagas, projetos e colaborações.",
+    "linkedin_cta": "Chamar no LinkedIn"
+  },
+  "not_found": {
+    "title": "Página não encontrada",
+    "description": "O endereço que você tentou acessar não existe ou foi movido.",
+    "back": "Voltar para o início"
+  },
+  "seo": {
+    "default_title": "Lucas Anselmo | Desenvolvedor Front-end React e Next.js",
+    "default_description": "Desenvolvedor front-end com 4+ anos de experiência em React, TypeScript e Next.js. Veja meus projetos, carreira no CPQD e e-commerce, e entre em contato."
+  },
+  "a11y": {
+    "skip": "Pular para o conteúdo principal",
+    "open_menu": "Abrir menu",
+    "close_menu": "Fechar menu",
+    "menu": "Menu de navegação",
+    "main_nav": "Navegação principal",
+    "footer_nav": "Links do rodapé",
+    "new_tab": "(abre em nova aba)",
+    "download_hint": "(download do arquivo PDF)",
+    "tech_list": "Tecnologias utilizadas",
+    "page_loaded": "Página carregada"
   }
 }

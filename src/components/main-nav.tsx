@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { v4 as uuidv4 } from "uuid";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router";
 
 interface NavLink {
   id: string;
@@ -19,22 +19,41 @@ const navLinks: NavLink[] = [
     to: "/projects",
     label: "header.projects",
   },
+  {
+    id: uuidv4(),
+    to: "/contact",
+    label: "header.contact",
+  },
 ];
 
-export function MainNav() {
+interface MainNavProps {
+  ariaLabel: string;
+  className?: string;
+}
+
+export function MainNav({
+  ariaLabel,
+  className = "flex items-center gap-2",
+}: MainNavProps) {
   const { t } = useTranslation();
 
   return (
-    <nav>
-      <ul className="flex items-center gap-2">
+    <nav aria-label={ariaLabel}>
+      <ul className={className}>
         {navLinks.map((params) => (
           <li key={params.id}>
-            <Link
+            <NavLink
               to={params.to}
-              className="text-base font-nunito font-light underline decoration-sky-700 decoration-1 underline-offset-1"
+              className={({ isActive }) =>
+                `rounded-lg px-3 py-1.5 text-base font-nunito font-semibold transition-colors ${
+                  isActive
+                    ? "bg-ink text-white"
+                    : "text-neutral-700 hover:bg-neutral-200/70"
+                }`
+              }
             >
               {t(params.label)}
-            </Link>
+            </NavLink>
           </li>
         ))}
       </ul>
